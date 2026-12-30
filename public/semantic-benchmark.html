@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semantic Similarity Review</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 24px; background: #f5f6f8; color: #222; }
+.group { background: white; padding: 16px; margin: 18px 0; border-radius: 10px; }
+.images { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+article { min-width: 0; }
+img { width: 100%; height: 220px; object-fit: contain; background: #eee; border-radius: 6px; }
+b, small { display: block; margin-top: 8px; overflow-wrap: anywhere; }
+small { color: #666; font-size: 11px; }
+@media(max-width: 800px) { .images { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<h1>Semantic Similarity Review</h1>
+<p>First 50 images and their top 3 nearest matches.</p>
+<p>Model: onnx-community/dinov3-vits16-pretrain-lvd1689m-ONNX | Images: 5314</p>
+<p>Cosine scores are similarity measurements, not duplicate probabilities.</p>
+
+    <section class="group">
+      <h3>Image 1</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00065e4ac053f57ee97f3675531bd521cdab951d7f3f22e821362623df1f0e1d.jpg">
+          <b>Original</b>
+          <small>00065e4ac053f57ee97f3675531bd521cdab951d7f3f22e821362623df1f0e1d.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/f63f9c27be20f585e6eb1d1771a8f45db56870d551d9e243b9f18d2e151fcda1.jpg">
+            <b>Cosine score: 0.8313</b>
+            <small>f63f9c27be20f585e6eb1d1771a8f45db56870d551d9e243b9f18d2e151fcda1.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/a4ed224ff5745c365fd1f11e812f586d92dd028bbc044cd1fe33a6d5aec3b2ab.jpg">
+            <b>Cosine score: 0.7650</b>
+            <small>a4ed224ff5745c365fd1f11e812f586d92dd028bbc044cd1fe33a6d5aec3b2ab.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/a8ced48dcd631e766648e5d8fb1bb33c487563db98b59e59fc17b21389910b67.jpg">
+            <b>Cosine score: 0.5950</b>
+            <small>a8ced48dcd631e766648e5d8fb1bb33c487563db98b59e59fc17b21389910b67.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 2</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00247ec6ee04fcb96217d2bfe9a286db561f55da7304fec24ad05801352e2479.jpg">
+          <b>Original</b>
+          <small>00247ec6ee04fcb96217d2bfe9a286db561f55da7304fec24ad05801352e2479.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/dc2b5be31366d9c67b7b12e8f9b997ea3089ada1fd770efa1abdc725b4455177.jpg">
+            <b>Cosine score: 0.9293</b>
+            <small>dc2b5be31366d9c67b7b12e8f9b997ea3089ada1fd770efa1abdc725b4455177.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/53d5075b6c6ae6fc77b7173089a68e5a1057ceb80e362c52f8c10fc9259e78a7.jpg">
+            <b>Cosine score: 0.8224</b>
+            <small>53d5075b6c6ae6fc77b7173089a68e5a1057ceb80e362c52f8c10fc9259e78a7.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e68a3644ea3861a25a8fd277942ba3422e7c721080acc08038094b8844ffff12.jpg">
+            <b>Cosine score: 0.7613</b>
+            <small>e68a3644ea3861a25a8fd277942ba3422e7c721080acc08038094b8844ffff12.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 3</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/003019ca90a90df17b307700439739953dc7ef0c5257f00037831d09dff8f411.jpg">
+          <b>Original</b>
+          <small>003019ca90a90df17b307700439739953dc7ef0c5257f00037831d09dff8f411.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/6032d445ffde55fc5db3c0e40c3fda12645231631d94223f09baf4a086aabe43.jpg">
+            <b>Cosine score: 0.7534</b>
+            <small>6032d445ffde55fc5db3c0e40c3fda12645231631d94223f09baf4a086aabe43.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/48e0206092590944f7bc3af84dc20dbdb262330bb69283688708920525bbf3d3.jpg">
+            <b>Cosine score: 0.7077</b>
+            <small>48e0206092590944f7bc3af84dc20dbdb262330bb69283688708920525bbf3d3.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/8a7072a3373dd58b4eb1c165e1f17bfab193940ac24ceed427d9b520fb74e3c1.jpg">
+            <b>Cosine score: 0.7044</b>
+            <small>8a7072a3373dd58b4eb1c165e1f17bfab193940ac24ceed427d9b520fb74e3c1.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 4</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0036baf7f068ec700aef668f113996d09e7267bfbc656cf1c0989d311ebe9d3b.jpg">
+          <b>Original</b>
+          <small>0036baf7f068ec700aef668f113996d09e7267bfbc656cf1c0989d311ebe9d3b.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/4b969ccab0f74ddcc56385e73a36caace519ca4d62be28d000130b164c4856b3.jpg">
+            <b>Cosine score: 0.9128</b>
+            <small>4b969ccab0f74ddcc56385e73a36caace519ca4d62be28d000130b164c4856b3.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/ce6bf590abdec465da9c403d3802a1e0c513fbd365e8b0ba8ff289ea8678ac2e.jpg">
+            <b>Cosine score: 0.9057</b>
+            <small>ce6bf590abdec465da9c403d3802a1e0c513fbd365e8b0ba8ff289ea8678ac2e.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/d4a3ac89229cce18f8b6ae95c5fad8c4cc9ca75cb0600706f52f2795d8635a62.jpg">
+            <b>Cosine score: 0.8815</b>
+            <small>d4a3ac89229cce18f8b6ae95c5fad8c4cc9ca75cb0600706f52f2795d8635a62.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 5</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00497a51fb2db294fff36147bfcc2efa8414027922d0905fa9ec77c2858f7b4d.jpg">
+          <b>Original</b>
+          <small>00497a51fb2db294fff36147bfcc2efa8414027922d0905fa9ec77c2858f7b4d.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/83c26e3e2e309d2af4eeb3a5e5090906745680c18f3d950b29b25ef710cf4fbe.jpg">
+            <b>Cosine score: 0.8548</b>
+            <small>83c26e3e2e309d2af4eeb3a5e5090906745680c18f3d950b29b25ef710cf4fbe.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/32ffc5f5b9176c4420655c01ac0b6c434f755f2e99c0aca082d3249b401e1dfb.jpg">
+            <b>Cosine score: 0.8499</b>
+            <small>32ffc5f5b9176c4420655c01ac0b6c434f755f2e99c0aca082d3249b401e1dfb.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/2ab2fc7f58fe7f95efb8f51b3f9b51aef48645e56448cde20f6a5727dc409c8e.jpg">
+            <b>Cosine score: 0.8457</b>
+            <small>2ab2fc7f58fe7f95efb8f51b3f9b51aef48645e56448cde20f6a5727dc409c8e.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 6</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/004c37e3dbdb9c2f569f722c57b69459ba68aed51b3f927c552a23218ea49408.jpg">
+          <b>Original</b>
+          <small>004c37e3dbdb9c2f569f722c57b69459ba68aed51b3f927c552a23218ea49408.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/d1172d35f05940acac31e00fb2a1cc1b9f7485d2d2bb6bf47999a958cbdd2433.jpg">
+            <b>Cosine score: 0.5319</b>
+            <small>d1172d35f05940acac31e00fb2a1cc1b9f7485d2d2bb6bf47999a958cbdd2433.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/c1ee588f740949284535dc1e3c9d30bfbce649d045f7097a903207ad12d957b1.jpg">
+            <b>Cosine score: 0.4971</b>
+            <small>c1ee588f740949284535dc1e3c9d30bfbce649d045f7097a903207ad12d957b1.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/c0589bfea076fbb608dcf2db0f65ae5ef86dd8e9db359a10a044c594244f4425.jpg">
+            <b>Cosine score: 0.4965</b>
+            <small>c0589bfea076fbb608dcf2db0f65ae5ef86dd8e9db359a10a044c594244f4425.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 7</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0080d0566be1ad81d5e635f1daaee90ad3d20c6ff29ef34371bcbe9a2cf7c6f2.jpg">
+          <b>Original</b>
+          <small>0080d0566be1ad81d5e635f1daaee90ad3d20c6ff29ef34371bcbe9a2cf7c6f2.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/2afd84c71735a4ec59302125e200aeab0900f72f7792c526c32cff17772003fc.jpg">
+            <b>Cosine score: 0.6597</b>
+            <small>2afd84c71735a4ec59302125e200aeab0900f72f7792c526c32cff17772003fc.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e899a124d2b8cfabfd9f66e1942740f1e401110c235c59e958a09349e8c4ac5b.jpg">
+            <b>Cosine score: 0.6281</b>
+            <small>e899a124d2b8cfabfd9f66e1942740f1e401110c235c59e958a09349e8c4ac5b.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/aba63fcecedf540b948662a2b8511f9d12ccd87145d6f42b16c5914add3e41f3.jpg">
+            <b>Cosine score: 0.6268</b>
+            <small>aba63fcecedf540b948662a2b8511f9d12ccd87145d6f42b16c5914add3e41f3.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 8</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0087eaa7374bc2915a0d2ac6003aaf9f06ea2794df71443790b508057adf6026.jpg">
+          <b>Original</b>
+          <small>0087eaa7374bc2915a0d2ac6003aaf9f06ea2794df71443790b508057adf6026.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/bc7ee0500d6952c71124218c0be856420ed59b713b066eade4190f544ddedf21.jpg">
+            <b>Cosine score: 0.7046</b>
+            <small>bc7ee0500d6952c71124218c0be856420ed59b713b066eade4190f544ddedf21.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/8bbae75af6084f944329d1fb3f06010494d3b30ef154c3eaabab270ebd9dc56a.jpg">
+            <b>Cosine score: 0.7004</b>
+            <small>8bbae75af6084f944329d1fb3f06010494d3b30ef154c3eaabab270ebd9dc56a.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e82ebdfcfaaa9d82c01f6280fc3fb65b983e3ccab937f5abf0747fd9016b8096.jpg">
+            <b>Cosine score: 0.6872</b>
+            <small>e82ebdfcfaaa9d82c01f6280fc3fb65b983e3ccab937f5abf0747fd9016b8096.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 9</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/008ca87047bb64064105f613a24f0ae3e423574c10a5cc45cf0ed338917048b2.jpg">
+          <b>Original</b>
+          <small>008ca87047bb64064105f613a24f0ae3e423574c10a5cc45cf0ed338917048b2.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/c97f3eb06c16f8d24219848c3f7f977a4763fcfd35731776fe97d57968db6aeb.jpg">
+            <b>Cosine score: 0.7704</b>
+            <small>c97f3eb06c16f8d24219848c3f7f977a4763fcfd35731776fe97d57968db6aeb.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/cf4b23536b85fad063fd6efb1a53c5a55fbe1d447cd3c4ab73635341bfa79f40.jpg">
+            <b>Cosine score: 0.7068</b>
+            <small>cf4b23536b85fad063fd6efb1a53c5a55fbe1d447cd3c4ab73635341bfa79f40.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/b36bdb158f6d8982d3bd06162f3973dc73acd6bb651049e651385236ae704f5a.jpg">
+            <b>Cosine score: 0.6390</b>
+            <small>b36bdb158f6d8982d3bd06162f3973dc73acd6bb651049e651385236ae704f5a.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 10</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/008e9b549a91c0f90cfb618fa665172adf582c7b6eb128ecceb900ce1310d003.jpg">
+          <b>Original</b>
+          <small>008e9b549a91c0f90cfb618fa665172adf582c7b6eb128ecceb900ce1310d003.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/0d108695b8ff456f56f2fa930fd7c84a7bcb012a7ca5c1c07f0d9736b3d17075.jpg">
+            <b>Cosine score: 0.9011</b>
+            <small>0d108695b8ff456f56f2fa930fd7c84a7bcb012a7ca5c1c07f0d9736b3d17075.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/1bca89917cb484b411a5202d2ea54a47a9df7dda790d4e169051c722be138a00.jpg">
+            <b>Cosine score: 0.8747</b>
+            <small>1bca89917cb484b411a5202d2ea54a47a9df7dda790d4e169051c722be138a00.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/a53b71b30854b3da01e17620d10e5cf5d09c3804ded1d24df55d99e1a52c6fd4.jpg">
+            <b>Cosine score: 0.8475</b>
+            <small>a53b71b30854b3da01e17620d10e5cf5d09c3804ded1d24df55d99e1a52c6fd4.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 11</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/009537338d220f5d2cf9acec31e703291aa06ef4178f00baa8675d509d6bffdc.jpg">
+          <b>Original</b>
+          <small>009537338d220f5d2cf9acec31e703291aa06ef4178f00baa8675d509d6bffdc.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/a606c26c8e34ea14eef7b818231133c5587f9e7aebd593a4e49c1179935698c8.jpg">
+            <b>Cosine score: 0.7849</b>
+            <small>a606c26c8e34ea14eef7b818231133c5587f9e7aebd593a4e49c1179935698c8.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/b4a43dad1c403661192d188c9ebf44f33c5268c5b96467ecaf9160d94db3544a.jpg">
+            <b>Cosine score: 0.6653</b>
+            <small>b4a43dad1c403661192d188c9ebf44f33c5268c5b96467ecaf9160d94db3544a.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/a38a0d77eb17f508271246486022bf719bd1c1ebbbdbc44f94b4f1f22c0ee9a2.jpg">
+            <b>Cosine score: 0.6635</b>
+            <small>a38a0d77eb17f508271246486022bf719bd1c1ebbbdbc44f94b4f1f22c0ee9a2.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 12</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/009617004517213b0a58481def4d5a0dca0a409bde989cff4fb6e73e20842bc5.jpg">
+          <b>Original</b>
+          <small>009617004517213b0a58481def4d5a0dca0a409bde989cff4fb6e73e20842bc5.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/2c615d09d5a8e09dab55476c71eac74e3af1551bffdb0d543d940d4f5f0e1747.jpg">
+            <b>Cosine score: 0.9553</b>
+            <small>2c615d09d5a8e09dab55476c71eac74e3af1551bffdb0d543d940d4f5f0e1747.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/861babca0c8aefcb8d98ba0b8f20a0a22589a12b837092dcb0e1b04458b93918.jpg">
+            <b>Cosine score: 0.6517</b>
+            <small>861babca0c8aefcb8d98ba0b8f20a0a22589a12b837092dcb0e1b04458b93918.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/1f3aea5e7c0555b5cb50bf48ebda7a60d4cf8127fa82f3fc321cddf81f0fc4bd.jpg">
+            <b>Cosine score: 0.6481</b>
+            <small>1f3aea5e7c0555b5cb50bf48ebda7a60d4cf8127fa82f3fc321cddf81f0fc4bd.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 13</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00a03a8088cd6225b4113fe3ddc0cdcbc8de2f180bf12a523e7168fc9636752b.jpg">
+          <b>Original</b>
+          <small>00a03a8088cd6225b4113fe3ddc0cdcbc8de2f180bf12a523e7168fc9636752b.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/f80e84ee263f3d9186c90dc798933aae833514c42e51ecb4f3e9305fb9837e87.jpg">
+            <b>Cosine score: 0.8768</b>
+            <small>f80e84ee263f3d9186c90dc798933aae833514c42e51ecb4f3e9305fb9837e87.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/0a738d99d25f4ca8d045fb5eb62f8a92ea470f663355416690c56bdad5f363b2.jpg">
+            <b>Cosine score: 0.8319</b>
+            <small>0a738d99d25f4ca8d045fb5eb62f8a92ea470f663355416690c56bdad5f363b2.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/fca26f04e0975291ecce4089fc49d1bb853600dd04bd6641652c83f6b95e01e9.jpg">
+            <b>Cosine score: 0.6725</b>
+            <small>fca26f04e0975291ecce4089fc49d1bb853600dd04bd6641652c83f6b95e01e9.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 14</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00b4f06c464de4deb203fbd5850cef2917524dff1c6a46c36572f36abe58bde9.jpg">
+          <b>Original</b>
+          <small>00b4f06c464de4deb203fbd5850cef2917524dff1c6a46c36572f36abe58bde9.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/364785a84d25849a99bb471e54d2ce902bcdfcb297393076a7e24ffb81afd11a.jpg">
+            <b>Cosine score: 0.8951</b>
+            <small>364785a84d25849a99bb471e54d2ce902bcdfcb297393076a7e24ffb81afd11a.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/80ed79a9f5781f17b7bedd3e0b7b473e4605a42917ffb85122db0705ad8c399f.jpg">
+            <b>Cosine score: 0.8562</b>
+            <small>80ed79a9f5781f17b7bedd3e0b7b473e4605a42917ffb85122db0705ad8c399f.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/091d73180c7257e468a46084bb41a5cfa6b07b57f96e50ddbfc4333fd4800cdf.jpg">
+            <b>Cosine score: 0.8479</b>
+            <small>091d73180c7257e468a46084bb41a5cfa6b07b57f96e50ddbfc4333fd4800cdf.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 15</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00e300280d99fe662e19625f1178aa033a2ad748bfdfad672bd7e0ef924c0825.jpg">
+          <b>Original</b>
+          <small>00e300280d99fe662e19625f1178aa033a2ad748bfdfad672bd7e0ef924c0825.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/9ca1d4cd37f1563dfb1269328dddd0bcf7dda5033cd9f421faa5299314a04d72.jpg">
+            <b>Cosine score: 0.7424</b>
+            <small>9ca1d4cd37f1563dfb1269328dddd0bcf7dda5033cd9f421faa5299314a04d72.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/473525190cd476d666f818ae78aaa9c30711a5ec81997922afd383d256bdb02b.jpg">
+            <b>Cosine score: 0.7224</b>
+            <small>473525190cd476d666f818ae78aaa9c30711a5ec81997922afd383d256bdb02b.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/b1b0e4e56e96578156b5fe47eecb9e71176afb90b9f9d69d6ba510912b96f38a.jpg">
+            <b>Cosine score: 0.7184</b>
+            <small>b1b0e4e56e96578156b5fe47eecb9e71176afb90b9f9d69d6ba510912b96f38a.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 16</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00e45d5eccb0c9fe056d2b90c9d803ae890cfd4071712943147d5715631e17e1.jpg">
+          <b>Original</b>
+          <small>00e45d5eccb0c9fe056d2b90c9d803ae890cfd4071712943147d5715631e17e1.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/40b582384c4733be50dae05acb290825a9c22adc842e6df1890630baac083b46.jpg">
+            <b>Cosine score: 0.7828</b>
+            <small>40b582384c4733be50dae05acb290825a9c22adc842e6df1890630baac083b46.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e0c0570082a6cdbbab3140af2ed1d37b7ce9eb9433215ad16d3304e0fa704ac1.jpg">
+            <b>Cosine score: 0.7250</b>
+            <small>e0c0570082a6cdbbab3140af2ed1d37b7ce9eb9433215ad16d3304e0fa704ac1.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/9f02a5d53a06d637dc19f1996c2d8d90ce2af0306091b3e26827c550e4914844.jpg">
+            <b>Cosine score: 0.6670</b>
+            <small>9f02a5d53a06d637dc19f1996c2d8d90ce2af0306091b3e26827c550e4914844.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 17</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00e96a28c2297816254d2ce6596b2b779cc532221c73ae79cf8f1924edebc8ba.jpg">
+          <b>Original</b>
+          <small>00e96a28c2297816254d2ce6596b2b779cc532221c73ae79cf8f1924edebc8ba.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/be326ff8c4f81cd17cffd169cf716bb3d2e981711c9929b93526b01ac06474bd.jpg">
+            <b>Cosine score: 0.8016</b>
+            <small>be326ff8c4f81cd17cffd169cf716bb3d2e981711c9929b93526b01ac06474bd.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/c1d4dc7011ef1f1ed754604ebca0bf2823c609ebcfb99fb6d504f482c18d0cb5.jpg">
+            <b>Cosine score: 0.7235</b>
+            <small>c1d4dc7011ef1f1ed754604ebca0bf2823c609ebcfb99fb6d504f482c18d0cb5.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/15ac5209a4070a0d53214e01ebf1f1fd2f532557e37272459996e7dda5a278ba.jpg">
+            <b>Cosine score: 0.7070</b>
+            <small>15ac5209a4070a0d53214e01ebf1f1fd2f532557e37272459996e7dda5a278ba.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 18</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/00ed486d8b465d4c9f9c3542e00fbac906ecd928d6dda884313ccd8720f19bd7.jpg">
+          <b>Original</b>
+          <small>00ed486d8b465d4c9f9c3542e00fbac906ecd928d6dda884313ccd8720f19bd7.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/4837306fc470c6ebfb39329a588dafa3308e6575fb19dfbcf7ddc1a977c02e92.jpg">
+            <b>Cosine score: 0.5715</b>
+            <small>4837306fc470c6ebfb39329a588dafa3308e6575fb19dfbcf7ddc1a977c02e92.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/f15d90262a40aba182903f27c3b24a3e33471dc8791b7458c6a1065d7b5c2b3d.jpg">
+            <b>Cosine score: 0.5603</b>
+            <small>f15d90262a40aba182903f27c3b24a3e33471dc8791b7458c6a1065d7b5c2b3d.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/ce95d86d7a3c6ca218d7143d9fc0a9e039d798406d7a185711de715c52cd1316.jpg">
+            <b>Cosine score: 0.5569</b>
+            <small>ce95d86d7a3c6ca218d7143d9fc0a9e039d798406d7a185711de715c52cd1316.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 19</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0105558e28cd46c57620b123ec18cf8fb13f2cc878f691d43f3dfcf6cf170cf1.jpg">
+          <b>Original</b>
+          <small>0105558e28cd46c57620b123ec18cf8fb13f2cc878f691d43f3dfcf6cf170cf1.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/367830c466a2979ce95a5eac0e1134fdceaea5f14046a1875a1bcad3c0d861d5.jpg">
+            <b>Cosine score: 0.7912</b>
+            <small>367830c466a2979ce95a5eac0e1134fdceaea5f14046a1875a1bcad3c0d861d5.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/7a1eb465de157e70f0e5d4981e8fe243343b8491c8ded0c9f6fe4b0ba1cb895d.jpg">
+            <b>Cosine score: 0.7156</b>
+            <small>7a1eb465de157e70f0e5d4981e8fe243343b8491c8ded0c9f6fe4b0ba1cb895d.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/eccc70c0546a0a8e70aaf6258258bbcbb1860003fb0a3d275ebb18810597ea12.jpg">
+            <b>Cosine score: 0.7139</b>
+            <small>eccc70c0546a0a8e70aaf6258258bbcbb1860003fb0a3d275ebb18810597ea12.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 20</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/012d4b72abe10af64971a97518439859140f8e18b51e0cc27b29d66fcc347260.jpg">
+          <b>Original</b>
+          <small>012d4b72abe10af64971a97518439859140f8e18b51e0cc27b29d66fcc347260.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/9efd6e5e1f4daa2ecf44da85aaf35266c0e03cc8139838fa121a2dd9797fb53a.jpg">
+            <b>Cosine score: 0.7454</b>
+            <small>9efd6e5e1f4daa2ecf44da85aaf35266c0e03cc8139838fa121a2dd9797fb53a.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/4a2d9cb21a6ae01c9a234200754eff2314d40b5e6d49b9f1be55aefbe10b2160.jpg">
+            <b>Cosine score: 0.7292</b>
+            <small>4a2d9cb21a6ae01c9a234200754eff2314d40b5e6d49b9f1be55aefbe10b2160.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/f6955a47dd1efb2889d2dbb4ff4152d7539ca82a009447c96976a30a6d765dff.jpg">
+            <b>Cosine score: 0.6694</b>
+            <small>f6955a47dd1efb2889d2dbb4ff4152d7539ca82a009447c96976a30a6d765dff.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 21</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/012ee2a7c554a21e4760cf172b755d51aa6c23c94bebba1c874483b4c9048e8b.jpg">
+          <b>Original</b>
+          <small>012ee2a7c554a21e4760cf172b755d51aa6c23c94bebba1c874483b4c9048e8b.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/61dbbe2173617693fd93a899d26feba0b34c4a9824505bd19b069c0e51f29aa4.jpg">
+            <b>Cosine score: 0.7341</b>
+            <small>61dbbe2173617693fd93a899d26feba0b34c4a9824505bd19b069c0e51f29aa4.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/62f6554e774c6d496a5eb13c7affc2d227d0aa15225a43472f879b6ab4a495e6.jpg">
+            <b>Cosine score: 0.7103</b>
+            <small>62f6554e774c6d496a5eb13c7affc2d227d0aa15225a43472f879b6ab4a495e6.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/9e91006968ac721a0b7dc60865ba5b4a3f8559e68e3f0550e9ccb622aa3245bf.jpg">
+            <b>Cosine score: 0.7023</b>
+            <small>9e91006968ac721a0b7dc60865ba5b4a3f8559e68e3f0550e9ccb622aa3245bf.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 22</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/013297de7e28eb07624b78f886654a42de81c5d46c0d08d3e5f0ecf640bb25e7.jpg">
+          <b>Original</b>
+          <small>013297de7e28eb07624b78f886654a42de81c5d46c0d08d3e5f0ecf640bb25e7.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/81bdc33e6965b75de34bedb2c668fc7570de5b760f387b41a0bf2c0d12becdd0.jpg">
+            <b>Cosine score: 0.7806</b>
+            <small>81bdc33e6965b75de34bedb2c668fc7570de5b760f387b41a0bf2c0d12becdd0.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/26b90e0bc4a30f013877b8fe6eabcf9b72f320e4aa8c6a9147082a8fac9ff654.jpg">
+            <b>Cosine score: 0.7115</b>
+            <small>26b90e0bc4a30f013877b8fe6eabcf9b72f320e4aa8c6a9147082a8fac9ff654.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/5cc98d8b09ac6c7ce9813df9ba93cb26e472ee19cb103b691104efa1241ad9d8.jpg">
+            <b>Cosine score: 0.6690</b>
+            <small>5cc98d8b09ac6c7ce9813df9ba93cb26e472ee19cb103b691104efa1241ad9d8.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 23</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/013579795f12238a54f03121fa8e2aea61c5d91a2fbd06a253f35c64d50283f1.jpg">
+          <b>Original</b>
+          <small>013579795f12238a54f03121fa8e2aea61c5d91a2fbd06a253f35c64d50283f1.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/9d1ab63716071ac0574445a522d5cd873c9350b0b4a8611f7da09363d784b51b.jpg">
+            <b>Cosine score: 0.6788</b>
+            <small>9d1ab63716071ac0574445a522d5cd873c9350b0b4a8611f7da09363d784b51b.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/4464a7dc8083c28a60c30b8b0e87188bd222378cda99d6f4b507cf4120442271.jpg">
+            <b>Cosine score: 0.6769</b>
+            <small>4464a7dc8083c28a60c30b8b0e87188bd222378cda99d6f4b507cf4120442271.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/f2323a4879c9c544c1fc6bb5a46e952ff614cb4745645f14f5861f4ffa76c46d.jpg">
+            <b>Cosine score: 0.6745</b>
+            <small>f2323a4879c9c544c1fc6bb5a46e952ff614cb4745645f14f5861f4ffa76c46d.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 24</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0135eb5dc719beb33f58f1e6afd5127b0617d9d321b053eee358e9dd3c5691f1.jpg">
+          <b>Original</b>
+          <small>0135eb5dc719beb33f58f1e6afd5127b0617d9d321b053eee358e9dd3c5691f1.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/f839a175a0e5f090dc3e615d10c22d5a598cdecabd4811ed191a41d06183b4da.jpg">
+            <b>Cosine score: 0.5563</b>
+            <small>f839a175a0e5f090dc3e615d10c22d5a598cdecabd4811ed191a41d06183b4da.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/01e6ea201666b741ffa311d8833ac1e94dbff7a2dcc597d60be5cf2c5d1f3b40.jpg">
+            <b>Cosine score: 0.5395</b>
+            <small>01e6ea201666b741ffa311d8833ac1e94dbff7a2dcc597d60be5cf2c5d1f3b40.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/60d5aff30e4acdff70e46dd96ef37dd14f826ed701a20ce84facea536a7fc758.jpg">
+            <b>Cosine score: 0.5364</b>
+            <small>60d5aff30e4acdff70e46dd96ef37dd14f826ed701a20ce84facea536a7fc758.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 25</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0156c23fe3563926984c412da0d1e76a925c4ca1c0e9dd9adeaff6e52cbb9642.jpg">
+          <b>Original</b>
+          <small>0156c23fe3563926984c412da0d1e76a925c4ca1c0e9dd9adeaff6e52cbb9642.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/0a7adacffd99cde0133657893024dc05405839fb4c52fb6d2e979d52fd78ba2c.jpg">
+            <b>Cosine score: 0.6044</b>
+            <small>0a7adacffd99cde0133657893024dc05405839fb4c52fb6d2e979d52fd78ba2c.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/3e677079da6ef2c5f00f087043a175a7bdb58c9f9b4902702c075a67ddb4aff6.jpg">
+            <b>Cosine score: 0.5884</b>
+            <small>3e677079da6ef2c5f00f087043a175a7bdb58c9f9b4902702c075a67ddb4aff6.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/14432c3c5e07a9b77a4d96cd906542682a10e96a5a6ab22c302d2a08299b16df.jpg">
+            <b>Cosine score: 0.5805</b>
+            <small>14432c3c5e07a9b77a4d96cd906542682a10e96a5a6ab22c302d2a08299b16df.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 26</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/018dfc4176f823220b4e3137609ed072e2074893067c9793050e929394f13a5a.jpg">
+          <b>Original</b>
+          <small>018dfc4176f823220b4e3137609ed072e2074893067c9793050e929394f13a5a.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/78cfa36fd9a60aa84efb1fc689fd3425dc4bfcdb56662444a1c2a8dc38ca4394.jpg">
+            <b>Cosine score: 0.8135</b>
+            <small>78cfa36fd9a60aa84efb1fc689fd3425dc4bfcdb56662444a1c2a8dc38ca4394.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/7b7204ac095a644a21a87757db1cf43b991ef5a0d9d2f0fa7126762762b52a8a.jpg">
+            <b>Cosine score: 0.8090</b>
+            <small>7b7204ac095a644a21a87757db1cf43b991ef5a0d9d2f0fa7126762762b52a8a.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/3eed3ded2c7f1db0c8e7c51dc1dfdccbbae017728860deb4d04f2c46d3bed37c.jpg">
+            <b>Cosine score: 0.5719</b>
+            <small>3eed3ded2c7f1db0c8e7c51dc1dfdccbbae017728860deb4d04f2c46d3bed37c.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 27</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01900431a6f5cc7299af45bc365411e88d589f8c02688631a26247a345647f25.jpg">
+          <b>Original</b>
+          <small>01900431a6f5cc7299af45bc365411e88d589f8c02688631a26247a345647f25.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/269b224025aeef3862b42a36104e9b5a7e0aa0fb7db766450d2c29ccf2865af3.jpg">
+            <b>Cosine score: 0.8504</b>
+            <small>269b224025aeef3862b42a36104e9b5a7e0aa0fb7db766450d2c29ccf2865af3.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/ea9f9fafbe9fc1f02ba88736c25bef3262239b68d7414814cba46bd36a0e03da.jpg">
+            <b>Cosine score: 0.8500</b>
+            <small>ea9f9fafbe9fc1f02ba88736c25bef3262239b68d7414814cba46bd36a0e03da.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e35ae29b5b5bb27866a37a3112681ff522bd71e4002d11bf8eccd04ec0763198.jpg">
+            <b>Cosine score: 0.7498</b>
+            <small>e35ae29b5b5bb27866a37a3112681ff522bd71e4002d11bf8eccd04ec0763198.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 28</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/019960e83e813818825673e20f4f3d0b62aa525a988f68df900708be7ff26832.jpg">
+          <b>Original</b>
+          <small>019960e83e813818825673e20f4f3d0b62aa525a988f68df900708be7ff26832.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/50c1c1dd4e34574e609fe8650955e90df8917f487459998dc8393442cf094a1e.jpg">
+            <b>Cosine score: 0.5887</b>
+            <small>50c1c1dd4e34574e609fe8650955e90df8917f487459998dc8393442cf094a1e.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e4b2ebbc58243b269210c41c7aca723f342582d6087e2572812937f86bd0d946.jpg">
+            <b>Cosine score: 0.5647</b>
+            <small>e4b2ebbc58243b269210c41c7aca723f342582d6087e2572812937f86bd0d946.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/f1ff13e1e974e622be24eb7ae5f986af9f0af2315d28c4a678dd16483e8a0e33.jpg">
+            <b>Cosine score: 0.5619</b>
+            <small>f1ff13e1e974e622be24eb7ae5f986af9f0af2315d28c4a678dd16483e8a0e33.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 29</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/019c9d6fcfe78208579c13f125dfe54b1d8bab4dbba54b37ba949aad8b9fc7aa.jpg">
+          <b>Original</b>
+          <small>019c9d6fcfe78208579c13f125dfe54b1d8bab4dbba54b37ba949aad8b9fc7aa.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/21aecc4161d18e259608ed2b598dddda529e676a75ff71a3c76ce57d48ea69a2.jpg">
+            <b>Cosine score: 0.8541</b>
+            <small>21aecc4161d18e259608ed2b598dddda529e676a75ff71a3c76ce57d48ea69a2.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/66217874dbd982c638891ac0e8b995894558af7f5cdec86f76b4dd78eadd8e39.jpg">
+            <b>Cosine score: 0.8513</b>
+            <small>66217874dbd982c638891ac0e8b995894558af7f5cdec86f76b4dd78eadd8e39.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/faa9fa9be7617c5ecd7c4cdda4deaff0a7209de57f0fcbbd1dca06578d44c004.jpg">
+            <b>Cosine score: 0.8501</b>
+            <small>faa9fa9be7617c5ecd7c4cdda4deaff0a7209de57f0fcbbd1dca06578d44c004.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 30</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01a24ea6dcd972a931d59307ac35eb1f0c0860e70c3c47911e0caee73a299690.jpg">
+          <b>Original</b>
+          <small>01a24ea6dcd972a931d59307ac35eb1f0c0860e70c3c47911e0caee73a299690.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/44f94fd29980ee1952567b04e536fa957d255f8b4cde5b933d0004848efedd69.jpg">
+            <b>Cosine score: 0.9236</b>
+            <small>44f94fd29980ee1952567b04e536fa957d255f8b4cde5b933d0004848efedd69.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/5d522cbb4a79a11f726db18ea60c14c4a99305b0471f42cb367d8272df0cd043.jpg">
+            <b>Cosine score: 0.8082</b>
+            <small>5d522cbb4a79a11f726db18ea60c14c4a99305b0471f42cb367d8272df0cd043.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/9e1871da3ab3c7b71340ba5eae3f4308ff0ca41bb34c6d8c87e974a881be5f51.jpg">
+            <b>Cosine score: 0.6508</b>
+            <small>9e1871da3ab3c7b71340ba5eae3f4308ff0ca41bb34c6d8c87e974a881be5f51.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 31</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01ae0f0e6945f3e0abc17f654b05c6d31760ebe95289495d1cb4030c5ae333c3.jpg">
+          <b>Original</b>
+          <small>01ae0f0e6945f3e0abc17f654b05c6d31760ebe95289495d1cb4030c5ae333c3.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/5193aabd8208c8bd2586d1ee93aabba99b5b66fb5a40e1ffe4f4a7e5de2c87b2.jpg">
+            <b>Cosine score: 0.6225</b>
+            <small>5193aabd8208c8bd2586d1ee93aabba99b5b66fb5a40e1ffe4f4a7e5de2c87b2.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/dda51c7a40c9ae80eadcf1daf2069a21561177a4bcc2a4865bb3414097b485f0.jpg">
+            <b>Cosine score: 0.5902</b>
+            <small>dda51c7a40c9ae80eadcf1daf2069a21561177a4bcc2a4865bb3414097b485f0.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/003019ca90a90df17b307700439739953dc7ef0c5257f00037831d09dff8f411.jpg">
+            <b>Cosine score: 0.5639</b>
+            <small>003019ca90a90df17b307700439739953dc7ef0c5257f00037831d09dff8f411.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 32</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01bd0a5d2de3c2baf104b78b9494eb9c825bc839cfa15676cbb62240b514353b.jpg">
+          <b>Original</b>
+          <small>01bd0a5d2de3c2baf104b78b9494eb9c825bc839cfa15676cbb62240b514353b.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/804134469483e435ea62336590f122455763e26c0f9990daf23f8f76a25895ae.jpg">
+            <b>Cosine score: 0.8675</b>
+            <small>804134469483e435ea62336590f122455763e26c0f9990daf23f8f76a25895ae.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/d9c6ba8422082d718a8e95c0552b8eb43d815402349697db4fe3c3e9e5d129fe.jpg">
+            <b>Cosine score: 0.6416</b>
+            <small>d9c6ba8422082d718a8e95c0552b8eb43d815402349697db4fe3c3e9e5d129fe.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/5ee4d210cddfa7c39f65294221faf673a898a08ee0db3b04821bf71c789602c3.jpg">
+            <b>Cosine score: 0.5638</b>
+            <small>5ee4d210cddfa7c39f65294221faf673a898a08ee0db3b04821bf71c789602c3.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 33</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01bf79b2959fed34c82f20d39d5d859f7f20b7a49bd748a2fad87bd7f8808cc4.jpg">
+          <b>Original</b>
+          <small>01bf79b2959fed34c82f20d39d5d859f7f20b7a49bd748a2fad87bd7f8808cc4.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/f22a7971d7c4e464b54a2b5d79364a183b9f17cd2e4d63e62a545487f4699f3c.jpg">
+            <b>Cosine score: 0.5894</b>
+            <small>f22a7971d7c4e464b54a2b5d79364a183b9f17cd2e4d63e62a545487f4699f3c.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/9571e16dc73f8fb4ceafe859476162fe791e65e364b7563d7a21d4d04cb6fe26.jpg">
+            <b>Cosine score: 0.5835</b>
+            <small>9571e16dc73f8fb4ceafe859476162fe791e65e364b7563d7a21d4d04cb6fe26.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/a1e1669d70abefb34debca2d117175601c438974f4e9c4f63b67e4226c85ea0c.jpg">
+            <b>Cosine score: 0.5811</b>
+            <small>a1e1669d70abefb34debca2d117175601c438974f4e9c4f63b67e4226c85ea0c.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 34</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01cd024fc78616020b5f517b0868698c9ee2b4eb9020c6f76ae9a5667d0e02b4.jpg">
+          <b>Original</b>
+          <small>01cd024fc78616020b5f517b0868698c9ee2b4eb9020c6f76ae9a5667d0e02b4.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/8907fa419090057b667fc5de951273d8548a92adff14cdf35e90273059fe8ded.jpg">
+            <b>Cosine score: 0.9114</b>
+            <small>8907fa419090057b667fc5de951273d8548a92adff14cdf35e90273059fe8ded.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/dcc5edf9d863eb52f8dd9d531e39c7122a4037bbe6037b2daab993e451bcf16f.jpg">
+            <b>Cosine score: 0.6802</b>
+            <small>dcc5edf9d863eb52f8dd9d531e39c7122a4037bbe6037b2daab993e451bcf16f.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/079c7a439152cff8e40f3ba95d6c06b6c6c7da0a8befab8830be86de7de01fa5.jpg">
+            <b>Cosine score: 0.6393</b>
+            <small>079c7a439152cff8e40f3ba95d6c06b6c6c7da0a8befab8830be86de7de01fa5.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 35</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01da76a4ece5d4c9f68d2590455a277388950bdf687ccbdfc7567c6ccc83949b.jpg">
+          <b>Original</b>
+          <small>01da76a4ece5d4c9f68d2590455a277388950bdf687ccbdfc7567c6ccc83949b.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/10f9ecf154955780348069bc263c6d0faf9901a85498a597ba218257089b1e33.jpg">
+            <b>Cosine score: 0.7625</b>
+            <small>10f9ecf154955780348069bc263c6d0faf9901a85498a597ba218257089b1e33.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/ab878713590ca7541da8b3473a13b7962801e2292cb782eebf6bed92e43c87e9.jpg">
+            <b>Cosine score: 0.7573</b>
+            <small>ab878713590ca7541da8b3473a13b7962801e2292cb782eebf6bed92e43c87e9.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/d8c6872110a0c7d6620adcd2c6ebc0d3bf8bd2c52344e7de857bc58a830c6ae7.jpg">
+            <b>Cosine score: 0.6798</b>
+            <small>d8c6872110a0c7d6620adcd2c6ebc0d3bf8bd2c52344e7de857bc58a830c6ae7.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 36</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01dd2c154682922e929cc53343817651c30b27fdfde53d00abfb92e243a29e59.jpg">
+          <b>Original</b>
+          <small>01dd2c154682922e929cc53343817651c30b27fdfde53d00abfb92e243a29e59.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/2189f53463abde9fd297fcc6dd87052832cf993a4d6c6168867a617081c007dd.jpg">
+            <b>Cosine score: 0.9018</b>
+            <small>2189f53463abde9fd297fcc6dd87052832cf993a4d6c6168867a617081c007dd.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e124d04108b1e0277b99fd9225b13568a6e143f52c7e81912582370b6cfbbc08.jpg">
+            <b>Cosine score: 0.8535</b>
+            <small>e124d04108b1e0277b99fd9225b13568a6e143f52c7e81912582370b6cfbbc08.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/d90a5f9a3688a35bd69ee4aa8af38ef0ca35bd727caa4bc4776c4cb030d90c72.jpg">
+            <b>Cosine score: 0.8161</b>
+            <small>d90a5f9a3688a35bd69ee4aa8af38ef0ca35bd727caa4bc4776c4cb030d90c72.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 37</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01e6314b74badd586974ef5d9d33ce55da479795fdb809a5bdcdbabb9126f50c.jpg">
+          <b>Original</b>
+          <small>01e6314b74badd586974ef5d9d33ce55da479795fdb809a5bdcdbabb9126f50c.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/a09222c7655dcf26e0fb50911120d2433e4d5fbfee2212df619abe8c76ab0301.jpg">
+            <b>Cosine score: 0.6037</b>
+            <small>a09222c7655dcf26e0fb50911120d2433e4d5fbfee2212df619abe8c76ab0301.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/f39831d7c238d9bc7a092608d61ed0ec209d3f3e20de08d50b39dd6acbe55e18.jpg">
+            <b>Cosine score: 0.5658</b>
+            <small>f39831d7c238d9bc7a092608d61ed0ec209d3f3e20de08d50b39dd6acbe55e18.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/5db532db006ea683fb6bcc09f3e02c821f2053ba8813b38351e6b63f21b66874.jpg">
+            <b>Cosine score: 0.5650</b>
+            <small>5db532db006ea683fb6bcc09f3e02c821f2053ba8813b38351e6b63f21b66874.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 38</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01e6ea201666b741ffa311d8833ac1e94dbff7a2dcc597d60be5cf2c5d1f3b40.jpg">
+          <b>Original</b>
+          <small>01e6ea201666b741ffa311d8833ac1e94dbff7a2dcc597d60be5cf2c5d1f3b40.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/da49aed289f6400bcefd55ecc0648c8f841580dffc29356cd198504f672875cd.jpg">
+            <b>Cosine score: 0.5403</b>
+            <small>da49aed289f6400bcefd55ecc0648c8f841580dffc29356cd198504f672875cd.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/0135eb5dc719beb33f58f1e6afd5127b0617d9d321b053eee358e9dd3c5691f1.jpg">
+            <b>Cosine score: 0.5395</b>
+            <small>0135eb5dc719beb33f58f1e6afd5127b0617d9d321b053eee358e9dd3c5691f1.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/1fa388e432b7ccb7c9d624c3c5690560b68872b63792d4aa693427d6edad518f.jpg">
+            <b>Cosine score: 0.5113</b>
+            <small>1fa388e432b7ccb7c9d624c3c5690560b68872b63792d4aa693427d6edad518f.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 39</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/01e90bed3f582cf6304b663fb276217e0b50f60cb177a0d152ebc67ce4cfb526.jpg">
+          <b>Original</b>
+          <small>01e90bed3f582cf6304b663fb276217e0b50f60cb177a0d152ebc67ce4cfb526.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/0858f151a95d8a8c445fe414f0a89f0ef5d199b728ac03c5c3a840655a69946c.jpg">
+            <b>Cosine score: 0.7781</b>
+            <small>0858f151a95d8a8c445fe414f0a89f0ef5d199b728ac03c5c3a840655a69946c.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/a8fa26a6fc3cadf6364f9b8e968ca66bc338115da109c22ccb10179fd2833bbd.jpg">
+            <b>Cosine score: 0.7404</b>
+            <small>a8fa26a6fc3cadf6364f9b8e968ca66bc338115da109c22ccb10179fd2833bbd.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/cf6d1dc2a6d0629840b3189c905bf551681d246dbaa7e0e8e02e48b1d0aa7135.jpg">
+            <b>Cosine score: 0.6186</b>
+            <small>cf6d1dc2a6d0629840b3189c905bf551681d246dbaa7e0e8e02e48b1d0aa7135.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 40</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0203f3c6eb5876ce1d0a6723201a1bd472e048a3ac01bae79c3ed7803fef8d5f.jpg">
+          <b>Original</b>
+          <small>0203f3c6eb5876ce1d0a6723201a1bd472e048a3ac01bae79c3ed7803fef8d5f.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/fc6a60f14e56b57d9078738947ddb05d09c11f7a7d397a9ea9c034d54f92f615.jpg">
+            <b>Cosine score: 0.8356</b>
+            <small>fc6a60f14e56b57d9078738947ddb05d09c11f7a7d397a9ea9c034d54f92f615.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/06339d68f968eacd73ad2e9f0faedb2aad5d48ac812264f06f5d8cb20e3177a9.jpg">
+            <b>Cosine score: 0.7407</b>
+            <small>06339d68f968eacd73ad2e9f0faedb2aad5d48ac812264f06f5d8cb20e3177a9.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e29e017a04ab326166520bd06952e323f60b665245878d75a00b923935ee0372.jpg">
+            <b>Cosine score: 0.7057</b>
+            <small>e29e017a04ab326166520bd06952e323f60b665245878d75a00b923935ee0372.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 41</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/021e05ecc6942072da57141a15056d93550efad4f06aed6da21af4dbcd429c8f.jpg">
+          <b>Original</b>
+          <small>021e05ecc6942072da57141a15056d93550efad4f06aed6da21af4dbcd429c8f.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/fc9568c34aa02cc6e0e0a719c9741986d8364a402369f3b6c49e9569e6b69ba0.jpg">
+            <b>Cosine score: 0.5681</b>
+            <small>fc9568c34aa02cc6e0e0a719c9741986d8364a402369f3b6c49e9569e6b69ba0.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/be84d1984d4bf905ec4b1810bd8ea353f070f93ff91e764c6ebd231dcb4cc80a.jpg">
+            <b>Cosine score: 0.5578</b>
+            <small>be84d1984d4bf905ec4b1810bd8ea353f070f93ff91e764c6ebd231dcb4cc80a.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/bbce97308d42e0c60fe31a3f782ebc53fd71105099fcf3e920accc64fcd4c97d.jpg">
+            <b>Cosine score: 0.5560</b>
+            <small>bbce97308d42e0c60fe31a3f782ebc53fd71105099fcf3e920accc64fcd4c97d.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 42</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0234b85413eb541f1b0164b9075d05bcb3c061b9646c4a7516476dd68f9d2e32.jpg">
+          <b>Original</b>
+          <small>0234b85413eb541f1b0164b9075d05bcb3c061b9646c4a7516476dd68f9d2e32.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/985e433bcc0dc5c3fe67d324bb50b6862b8051938334ea811f070144e0d75cd6.jpg">
+            <b>Cosine score: 0.7333</b>
+            <small>985e433bcc0dc5c3fe67d324bb50b6862b8051938334ea811f070144e0d75cd6.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/8829bd5d046a9e5639968d9c9fb54b48cb29ce9235cf08c6c31c8976fe180b99.jpg">
+            <b>Cosine score: 0.7031</b>
+            <small>8829bd5d046a9e5639968d9c9fb54b48cb29ce9235cf08c6c31c8976fe180b99.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/9465d6f2486befff3c76a151e90c544a3e465ec6f5095688fd4b3af21ec5ab5b.jpg">
+            <b>Cosine score: 0.6814</b>
+            <small>9465d6f2486befff3c76a151e90c544a3e465ec6f5095688fd4b3af21ec5ab5b.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 43</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/023b9f0409a1b56f727f71e61d26cac462db85d301623a4b4a2a82b549e1c3ce.jpg">
+          <b>Original</b>
+          <small>023b9f0409a1b56f727f71e61d26cac462db85d301623a4b4a2a82b549e1c3ce.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/d2e3d2edca25627fb38bf9c1e17d63d87485b08b8dfcb496c783d7aefbf534ce.jpg">
+            <b>Cosine score: 0.8222</b>
+            <small>d2e3d2edca25627fb38bf9c1e17d63d87485b08b8dfcb496c783d7aefbf534ce.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/0a30abb358840f68e3d3854980aafea79f665d240987e2ab0ea902a442856fdf.jpg">
+            <b>Cosine score: 0.8125</b>
+            <small>0a30abb358840f68e3d3854980aafea79f665d240987e2ab0ea902a442856fdf.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/e256fdc19f601158eae1623069984dcf9c4d924ddcd6aa9bf512c60047aa55cc.jpg">
+            <b>Cosine score: 0.7597</b>
+            <small>e256fdc19f601158eae1623069984dcf9c4d924ddcd6aa9bf512c60047aa55cc.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 44</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/02403519e8c286e76bbea1539494bbea38589cc63caa417877bd4f1b693f82b1.jpg">
+          <b>Original</b>
+          <small>02403519e8c286e76bbea1539494bbea38589cc63caa417877bd4f1b693f82b1.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/4db5d9629301c1ee7fa93c6e4d129a3e6ec59c3b42149a94cc03df55414bde00.jpg">
+            <b>Cosine score: 0.8324</b>
+            <small>4db5d9629301c1ee7fa93c6e4d129a3e6ec59c3b42149a94cc03df55414bde00.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/404c49c1ea307bb47a884f63be19e2b9083959117e8bd40b224e7a0789f62c09.jpg">
+            <b>Cosine score: 0.7052</b>
+            <small>404c49c1ea307bb47a884f63be19e2b9083959117e8bd40b224e7a0789f62c09.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/15c250e767b9ef6aa084221ce586c1c9ce1f37abec4fc0a34319bda407bff15f.jpg">
+            <b>Cosine score: 0.6976</b>
+            <small>15c250e767b9ef6aa084221ce586c1c9ce1f37abec4fc0a34319bda407bff15f.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 45</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/02472cb50d09481b4772bedc4f6506cc2ac75c148c6d0894efb06660784907e3.jpg">
+          <b>Original</b>
+          <small>02472cb50d09481b4772bedc4f6506cc2ac75c148c6d0894efb06660784907e3.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/74619958d12ffe55c3243b1f090c9efd58daa48ee7b767287d0c0b034b10ec38.jpg">
+            <b>Cosine score: 0.5804</b>
+            <small>74619958d12ffe55c3243b1f090c9efd58daa48ee7b767287d0c0b034b10ec38.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/40dc041d90882468b5424a7188da546afa6492e23a93e6a420788a34375f59c3.jpg">
+            <b>Cosine score: 0.5784</b>
+            <small>40dc041d90882468b5424a7188da546afa6492e23a93e6a420788a34375f59c3.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/a03eafbafab79f5408bcdc5b555a59c2170a10ad75fbbcab05753e435af56d2f.jpg">
+            <b>Cosine score: 0.5615</b>
+            <small>a03eafbafab79f5408bcdc5b555a59c2170a10ad75fbbcab05753e435af56d2f.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 46</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/0288d3b997a43d343f542de877faddab3f3c14b36978f450b5eec7cc0923123b.jpg">
+          <b>Original</b>
+          <small>0288d3b997a43d343f542de877faddab3f3c14b36978f450b5eec7cc0923123b.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/f125c78eca53e9c3e6d32b82564524a338e03056094d4aeb7f3a3900739ca9d4.jpg">
+            <b>Cosine score: 0.7689</b>
+            <small>f125c78eca53e9c3e6d32b82564524a338e03056094d4aeb7f3a3900739ca9d4.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/5fcca6f6e8b7b5aeae433e804c2a80609a370658a3940b05ccb1e73b414d76ab.jpg">
+            <b>Cosine score: 0.6831</b>
+            <small>5fcca6f6e8b7b5aeae433e804c2a80609a370658a3940b05ccb1e73b414d76ab.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/50c54e38d6b16f54f79cc998f37976f45cc989680401bb780fded67809008820.jpg">
+            <b>Cosine score: 0.6744</b>
+            <small>50c54e38d6b16f54f79cc998f37976f45cc989680401bb780fded67809008820.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 47</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/029994620977e8501e6c7f428efad515deb0b6a621e909f269f9769a0277edfe.jpg">
+          <b>Original</b>
+          <small>029994620977e8501e6c7f428efad515deb0b6a621e909f269f9769a0277edfe.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/255beb80535aeb1050266b6fc4c1ddd97265950975a1c508fce945d65a1def6c.jpg">
+            <b>Cosine score: 0.8697</b>
+            <small>255beb80535aeb1050266b6fc4c1ddd97265950975a1c508fce945d65a1def6c.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/96ab8086e22c9436f7b07abe191e9588ebeea77ea83f1528d8578bad26bb7c1b.jpg">
+            <b>Cosine score: 0.8598</b>
+            <small>96ab8086e22c9436f7b07abe191e9588ebeea77ea83f1528d8578bad26bb7c1b.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/7b4c4ea98b435fb06799536a1140e5c5e393b9d955e84bc46b5ede4623edf6a6.jpg">
+            <b>Cosine score: 0.7347</b>
+            <small>7b4c4ea98b435fb06799536a1140e5c5e393b9d955e84bc46b5ede4623edf6a6.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 48</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/02a477647ebe8b9303d8f6051b14605017293f5562fae3aa8e70caee72c853c9.jpg">
+          <b>Original</b>
+          <small>02a477647ebe8b9303d8f6051b14605017293f5562fae3aa8e70caee72c853c9.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/a7233c651d64915e6f0d34fd9909623b1059fc2fc9cce4a6201b479645411cb2.jpg">
+            <b>Cosine score: 0.6890</b>
+            <small>a7233c651d64915e6f0d34fd9909623b1059fc2fc9cce4a6201b479645411cb2.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/855cbe966850c60082b91bde423b4ef5dd890143f31672f397a43bd701f865c3.jpg">
+            <b>Cosine score: 0.5677</b>
+            <small>855cbe966850c60082b91bde423b4ef5dd890143f31672f397a43bd701f865c3.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/9d092ab7421a24e12ac5a74203acf1ca2e82652237f5542da83829f9c2f3eaec.jpg">
+            <b>Cosine score: 0.5524</b>
+            <small>9d092ab7421a24e12ac5a74203acf1ca2e82652237f5542da83829f9c2f3eaec.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 49</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/02ad1924c8e85bbcfba65ee1084cad109fda3ec1c74dd996f68093b3e23e9224.jpg">
+          <b>Original</b>
+          <small>02ad1924c8e85bbcfba65ee1084cad109fda3ec1c74dd996f68093b3e23e9224.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/75252f3bbcbeb5dedc18fce42e673a2d75aa7788313ebbcffa5eeff01b879cde.jpg">
+            <b>Cosine score: 0.7647</b>
+            <small>75252f3bbcbeb5dedc18fce42e673a2d75aa7788313ebbcffa5eeff01b879cde.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/2606a24246f722bc375a591a2a966e2147a6a6534cedc3d7161ca2f015013605.jpg">
+            <b>Cosine score: 0.7252</b>
+            <small>2606a24246f722bc375a591a2a966e2147a6a6534cedc3d7161ca2f015013605.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/ea422c22c14b14664aeb88ce47bbde4aed4482908cfeb81354991561c35b5e6f.jpg">
+            <b>Cosine score: 0.7198</b>
+            <small>ea422c22c14b14664aeb88ce47bbde4aed4482908cfeb81354991561c35b5e6f.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+    <section class="group">
+      <h3>Image 50</h3>
+      <div class="images">
+        <article>
+          <img src="/api/thumbnails/02ae08a745177b0411416083ac1f47ec809db2edf122af56784f6dc1c3e4b8dd.jpg">
+          <b>Original</b>
+          <small>02ae08a745177b0411416083ac1f47ec809db2edf122af56784f6dc1c3e4b8dd.jpg</small>
+        </article>
+
+          <article>
+            <img src="/api/thumbnails/fafb481f069fab3a67aca2a93a9677fdef18010c2558a571d1eaf43e70c8b683.jpg">
+            <b>Cosine score: 0.8651</b>
+            <small>fafb481f069fab3a67aca2a93a9677fdef18010c2558a571d1eaf43e70c8b683.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/4180c8516c5e5ad032ec5db3b6d1c6fe6c38e127b53c507ce6521bffed22b2cb.jpg">
+            <b>Cosine score: 0.7844</b>
+            <small>4180c8516c5e5ad032ec5db3b6d1c6fe6c38e127b53c507ce6521bffed22b2cb.jpg</small>
+          </article>
+
+          <article>
+            <img src="/api/thumbnails/15b321f8827906bc8aba65168b3b83cb951f0b7d475a2b265f0d76aada712ad7.jpg">
+            <b>Cosine score: 0.7795</b>
+            <small>15b321f8827906bc8aba65168b3b83cb951f0b7d475a2b265f0d76aada712ad7.jpg</small>
+          </article>
+
+      </div>
+    </section>
+
+</body>
+</html>

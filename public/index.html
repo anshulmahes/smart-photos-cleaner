@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Smart Photos Cleaner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" data-view="overview" aria-label="Smart Photos Cleaner overview">
+        <span class="brand-mark">✦</span><span><strong>Smart Photos</strong><small>Cleaner</small></span>
+      </a>
+      <div class="local-note"><span class="status-dot"></span> Local library</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <div class="nav-label">LIBRARY</div>
+        <button class="nav-item active" data-view="overview"><span>⌂</span> Overview</button>
+        <button class="nav-item" data-view="all"><span>▦</span> All Photos</button>
+        <div class="nav-label nav-label-gap">REVIEW QUEUE</div>
+        <button class="nav-item" data-view="exact"><span>◉</span> Exact Matches</button>
+        <button class="nav-item" data-view="near"><span>◎</span> Near Duplicates</button>
+        <button class="nav-item" data-view="similar"><span>✣</span> Similar Photos</button>
+        <button class="nav-item" data-view="blurry"><span>◌</span> Blurry Photos</button>
+        <button class="nav-item" data-view="exposure"><span>☼</span> Dark &amp; Overexposed</button>
+        <button class="nav-item" data-view="screenshots"><span>▣</span> Screenshots</button>
+        <button class="nav-item" data-view="documents"><span>▤</span> Documents &amp; Receipts</button>
+        <button class="nav-item" data-view="memes"><span>▧</span> Memes &amp; Text-heavy</button>
+        <div class="nav-label nav-label-gap">YOUR ACTIVITY</div>
+        <button class="nav-item" data-view="decisions"><span>✓</span> Review Decisions</button>
+        <button class="nav-item" data-view="settings"><span>⚙</span> Settings &amp; Analysis</button>
+      </nav>
+      <div class="sidebar-footer"><span class="shield">◇</span><span><b>Your photos stay local</b><small>No cloud uploads</small></span></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="currentSection">Overview</strong></div>
+        <div class="topbar-actions"><span class="privacy-pill"><i></i> LOCAL ONLY</span><button class="icon-button" id="refreshOverview" title="Refresh dashboard">↻</button></div>
+      </header>
+
+      <div class="content-area">
+        <section class="view active" id="view-overview">
+          <div class="page-heading"><div><p class="eyebrow">YOUR LIBRARY AT A GLANCE</p><h1>Overview</h1><p class="subtitle">Review your local photo library and decide what deserves a closer look.</p></div><button class="button primary" data-go="decisions">Continue review <span>→</span></button></div>
+          <div class="stat-grid" id="overviewStats" aria-live="polite"><div class="loading-card">Loading local library summary…</div></div>
+          <div class="overview-columns">
+            <section class="panel category-panel"><div class="panel-heading"><div><h2>Review categories</h2><p>Choose a queue to review recommendations.</p></div><span class="subtle-badge">ADVISORY</span></div><div class="category-grid" id="categoryCards"></div></section>
+            <section class="panel progress-panel"><div class="panel-heading"><div><h2>Library health</h2><p>Coverage from saved local results.</p></div></div><div id="healthMetrics" class="health-metrics"></div><p class="panel-footnote">Analysis coverage reports saved eligible thumbnail records. Quality flags describe thumbnails, not original-photo quality.</p></section>
+          </div>
+          <div class="safety-banner"><span>ⓘ</span><p><strong>Every suggestion needs your review.</strong> Similarity scores show visual closeness and are not proof that photos are duplicates. Nothing is automatically deleted or changed in Google Photos.</p></div>
+        </section>
+
+        <section class="view" id="view-photos">
+          <div class="page-heading"><div><p class="eyebrow" id="photosEyebrow">LIBRARY</p><h1 id="photosTitle">All Photos</h1><p class="subtitle" id="photosSubtitle">Browse locally available thumbnails.</p></div><span class="result-count" id="viewCount">—</span></div>
+          <div class="toolbar"><label class="search-box" id="searchWrap"><span>⌕</span><input id="photoSearch" type="search" placeholder="Filter this page by filename"></label><span class="toolbar-note">Thumbnails load as you scroll</span><div class="review-tools" id="reviewTools" hidden><button class="button secondary" id="saveDecisions">Save decisions</button><button class="button secondary" id="exportDecisions">Export locally</button></div><div class="group-navigation" id="groupNavigation" hidden><button class="button secondary" id="previousGroup">← Previous Group</button><strong id="groupPosition">Group 0 of 0</strong><button class="button secondary" id="nextGroup">Next Group →</button></div></div>
+          <div class="photo-grid" id="photoGrid"></div>
+          <div class="pagination" id="allPagination"><button class="button secondary" id="previousPage">← Previous</button><span id="pageInfo">Page 1</span><button class="button secondary" id="nextPage">Next →</button></div>
+        </section>
+
+        <section class="view" id="view-settings">
+          <div class="page-heading"><div><p class="eyebrow">LOCAL PROCESSING</p><h1>Settings &amp; Analysis</h1><p class="subtitle">Run saved local analysis jobs only when you choose.</p></div></div>
+          <div class="settings-grid">
+            <article class="panel setting-card"><div class="setting-icon blue">⌁</div><h2>Image fingerprints &amp; quality</h2><p>Analyze eligible local thumbnails for exact matches, perceptual similarity, and thumbnail quality indicators.</p><button class="button primary job-button" data-run="/api/analysis/run" data-status="/api/analysis/status">Run image analysis</button></article>
+            <article class="panel setting-card"><div class="setting-icon purple">✣</div><h2>Semantic similarity</h2><p>Use the configured local DINOv3 model cache to update embeddings and cosine similarity scores.</p><button class="button primary job-button" data-run="/api/semantic-analysis/run" data-status="/api/semantic-analysis/status">Run semantic analysis</button></article>
+            <article class="panel setting-card"><div class="setting-icon amber">▤</div><h2>Photo categories</h2><p>Run the existing explainable local heuristic classifier over eligible analysis records.</p><button class="button primary job-button" data-run="/api/classification/run" data-status="/api/classification/status">Run classification</button></article>
+          </div>
+          <div class="panel recommendation-build"><div><h2>Refresh review recommendations</h2><p>Combines saved image, semantic, quality, and classification results. It does not rerun analysis.</p></div><button class="button primary" id="buildRecommendations">Build recommendations</button></div>
+          <div id="jobStatus" class="job-status" role="status">No local job started.</div>
+          <div class="panel settings-note"><h2>Privacy and safety</h2><p>All processing stays on this computer. Analysis uses saved local thumbnails. No model downloads or external photo uploads are triggered by this dashboard. Review decisions only record your choices locally; this application has no Google Photos delete action.</p></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="photoModal" class="photo-modal"><button class="modal-close" id="closeModal" aria-label="Close preview">×</button><img id="modalImage" alt="Expanded local thumbnail"><div id="modalCaption"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

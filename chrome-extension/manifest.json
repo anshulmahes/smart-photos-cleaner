@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "Smart Google Photos Cleaner",
+  "version": "1.1.0",
+  "description": "Local Google Photos scanner and inventory manager.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:4317/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

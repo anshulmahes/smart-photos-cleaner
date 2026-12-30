@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 320px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    #capture {
+      background: #188038;
+    }
+    .capture-mode {
+      margin: 8px 0 12px;
+      padding: 10px;
+      border: 1px solid #dadce0;
+      border-radius: 6px;
+    }
+    .capture-mode label { display: block; margin: 6px 0; }
+    #result {
+      margin-top: 15px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h2>Smart Photos Cleaner</h2>
+
+  <button id="scan">Start Full Library Scan</button>
+  <fieldset class="capture-mode">
+    <legend>Thumbnail recovery mode</legend>
+    <label><input type="radio" name="captureMode" value="test" checked> Controlled test</label>
+    <label for="testViewportLimit">Test viewport limit
+      <select id="testViewportLimit">
+        <option value="20" selected>20 viewports (default)</option>
+        <option value="50">50 viewports</option>
+        <option value="100">100 viewports</option>
+        <option value="200">200 viewports</option>
+      </select>
+    </label>
+    <label><input type="radio" name="captureMode" value="full"> Full library (no viewport cap)</label>
+  </fieldset>
+  <button id="capture">Start Automated Thumbnail Capture</button>
+
+  <div id="result">Ready.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

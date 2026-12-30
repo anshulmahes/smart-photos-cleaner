@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Full Library Thumbnail Capture</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 35px auto;
+      padding: 20px;
+      color: #202124;
+    }
+    button {
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 6px;
+      color: white;
+      background: #d93025;
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: .5;
+      cursor: default;
+    }
+    #progress {
+      margin-top: 20px;
+      padding: 16px;
+      background: #f1f3f4;
+      border-radius: 8px;
+      white-space: pre-wrap;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <h2>Full Library Thumbnail Capture</h2>
+  <p>
+    Keep the original Google Photos window open and visible.
+    The capture runs through your existing signed-in tab.
+  </p>
+  <p id="modeLabel"></p>
+  <button id="stop">Stop capture</button>
+  <div id="progress">Preparing capture...</div>
+  <script src="capture-mode.js"></script>
+  <script src="capture.js"></script>
+</body>
+</html>

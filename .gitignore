@@ -1,0 +1,23 @@
+node_modules/
+.browser-profile/
+.env
+.env.*
+.DS_Store
+data/
+backup/
+
+# Local exports, logs, and generated analysis outputs
+*.log
+review-decisions.json
+semantic-index.json
+semantic-similarity.json
+image-analysis.json
+thumbnail-audit.json
+classifications.json
+recommendations.json
+
+# Local model and browser session artifacts
+models/
+browser-profile/
+playwright-report/
+test-results/
